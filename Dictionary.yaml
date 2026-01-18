@@ -1,0 +1,73 @@
+
+# Data Dictionary (DuckDB)
+
+## **Table: songs**
+| Column | Type | Description |
+|------|------|------------|
+| track_id | VARCHAR | Spotify track ID |
+| track_name | VARCHAR | Song title |
+| artist_name | VARCHAR | Artist name |
+| playlist_genre | VARCHAR | Spotify genre |
+| playlist_subgenre | VARCHAR | Spotify subgenre |
+| danceability | DOUBLE | Audio feature |
+| energy | DOUBLE | Audio feature |
+| loudness | DOUBLE | Audio feature |
+| speechness | DOUBLE | Audio feature |
+| acousticness | DOUBLE | Audio feature |
+| instrumentalness | DOUBLE | Audio feature |
+| liveness | DOUBLE | Audio feature |
+| tempo | DOUBLE | BPM |
+| valence | DOUBLE | Musical positivity |
+| popularity | INTEGER | Spotify popularity score |
+
+---
+
+## **Table: charts**
+| Column | Type | Description |
+|------|------|------------|
+| spotify_id | VARCHAR | Spotify track ID |
+| track_name | VARCHAR | Song title |
+| artist_name | VARCHAR | Artist(s) |
+| iso2 | VARCHAR | Country ISO-2 code |
+| country | VARCHAR | Country name |
+| daily_rank | INTEGER | Chart rank |
+| is_explicit | BOOLEAN | Has Explicit content |
+| snapshot_date | DATE | Chart date |
+
+---
+
+## **Table: youtube_metrics**
+| Column | Type | Description |
+|------|------|------------|
+| track_name | VARCHAR | Song title |
+| artist | VARCHAR | Artist name |
+| views | BIGINT | YouTube views |
+| likes | BIGINT | YouTube likes |
+| comments | BIGINT | YouTube comments |
+| stream | BIGINT | Spotify streams |
+
+---
+
+## **Table: song_popularity_joined**
+| Column | Description |
+|------|------------|
+| track_name | Unified song identifier |
+| artist_name | Artist |
+| playlist_genre | Genre |
+| spotify_popularity | Spotify popularity |
+| youtube_views | YouTube views |
+| youtube_likes | YouTube likes |
+| country | Country name |
+| daily_rank | Chart rank |
+| snapshot_date | Date |
+
+---
+
+## **Table: countries**
+| Column | Description |
+|------|------------|
+| iso2 | ISO-3166-2 code |
+| iso3 | ISO-3166-3 code |
+| country | Country name |
+
+---

@@ -1,0 +1,23 @@
+DSF_midterm/
+│
+├── data/
+│   ├── raw/
+│   │   ├── 30000_spotify_songs.csv
+│   │   ├── universal_top_spotify_songs.csv
+│   │   └── Spotify_Youtube.csv
+│   │
+│   └── processed/   (optional, since DuckDB persists everything)
+│
+├── notebooks/
+│   ├── 01_ingest_and_clean.ipynb   # Phase 1
+│   └── 02_analysis_visualization.ipynb  # Phase 2
+│
+├── src/
+│   └── ingest_data.py   # Script version of Phase 1
+│
+├── database/
+│   └── spotify.duckdb
+│
+├── requirements.txt
+├── README.md
+└── data_dictionary.md
